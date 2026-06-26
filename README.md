@@ -1,16 +1,24 @@
-## Hi there 👋
+# Mohammed Owais Adam-Gavar
 
-<!--
-**Gavar19/gavar19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring cyber security professional based in Preston, UK. I recently completed a City & Guilds Level 3 in IT Systems & Principles (predicted Merit) and a Code Nation Master Cyber Security Bootcamp, and I am actively looking for a Level 4 or Degree Apprenticeship in cyber security or IT.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Skills (Foundational)
+
+- Cisco Packet Tracer — multi-subnet networks, VLANs, routing, DHCP, DNS
+- Active Directory & Windows Server 2025 — users, groups, NTFS permissions, shadow copies
+- Information security risk assessment — threat/vulnerability analysis, risk matrix, controls mapped to UK legislation
+- Windows hardening — firewall profiles, Software Restriction Policies, least privilege
+- Security tooling — Splunk, Wireshark, Nmap, TryHackMe
+- Web — HTML, CSS, JavaScript
+- Python & SQL
+
+## Certifications & Education
+
+- City & Guilds Level 3 IT Systems & Principles — completed 2026, awaiting results (predicted Merit)
+- Code Nation Master Cyber Security Bootcamp — 2024
+
+## Contact
+
+- Email: mohammedadamgavar@proton.me
