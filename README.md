@@ -1,24 +1,21 @@
 # Mohammed Owais Adam-Gavar
 
-Aspiring cyber security professional based in Preston, UK. I recently completed a City & Guilds Level 3 in IT Systems & Principles (predicted Merit) and a Code Nation Master Cyber Security Bootcamp, and I am actively looking for a Level 4 or Degree Apprenticeship in cyber security or IT.
-
-
+Aspiring DevOps / DevSecOps engineer based in Preston, UK. I'm a first-year Computer Science student (Software, Networking and AI) at Blackpool and The Fylde College, with the degree awarded by Lancaster University, and I plan to specialise in DevOps after my first year. I'm looking for part-time or undergraduate roles in DevOps, DevSecOps or cyber security that I can do alongside my studies.
 
 ## Skills (Foundational)
+- Networking: Cisco Packet Tracer, multi-subnet networks, VLANs, routing, DHCP, DNS
+- Active Directory & Windows Server 2025: users, groups, NTFS permissions, shadow copies
+- Information security risk assessment: threat and vulnerability analysis, risk matrix, controls mapped to UK legislation
+- Windows hardening: firewall profiles, Software Restriction Policies, least privilege
+- Security tooling: Wireshark, Nmap, Kali Linux, TryHackMe
+- Programming: C++ (current course), Python & SQL (basics), HTML, CSS, JavaScript
+- Git & GitHub
 
-- Cisco Packet Tracer — multi-subnet networks, VLANs, routing, DHCP, DNS
-- Active Directory & Windows Server 2025 — users, groups, NTFS permissions, shadow copies
-- Information security risk assessment — threat/vulnerability analysis, risk matrix, controls mapped to UK legislation
-- Windows hardening — firewall profiles, Software Restriction Policies, least privilege
-- Security tooling — Splunk, Wireshark, Nmap, TryHackMe
-- Web — HTML, CSS, JavaScript
-- Python & SQL
-
-## Certifications & Education
-
-- City & Guilds Level 3 IT Systems & Principles — completed 2026, awaiting results (predicted Merit)
-- Code Nation Master Cyber Security Bootcamp — 2024
+## Education & Certifications
+- CertHE Computer Science: Software, Networking and AI, Lancaster University (Blackpool and The Fylde College), 2026 to present
+- City & Guilds Level 3 IT Systems & Principles, 2026 (Pass)
+- Code Nation Master Cyber Security Bootcamp, 2024
 
 ## Contact
-
 - Email: mohammedadamgavar@proton.me
+- LinkedIn: [linkedin.com/in/mohammed-owais-adam-gavar-8234812b5](https://www.linkedin.com/in/mohammed-owais-adam-gavar-8234812b5)
